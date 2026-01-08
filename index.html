@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <title>Ayoub Fejraoui | Portfolio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #161f2f;
+      color: #e6f0ff;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      background: #032033;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 30px;
+      z-index: 100;
+    }
+
+    .logo {
+      background: #3b82f6;
+      width: 50px;
+      height: 50px;
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: bold;
+      transition: .3s;
+    }
+
+    .logo:hover {
+      transform: scale(1.1);
+    }
+
+    nav a {
+      color: #93c5fd;
+      margin-left: 20px;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    nav a:hover {
+      color: #60a5fa;
+    }
+
+    section {
+      max-width: 1100px;
+      margin: 60px auto;
+      padding: 30px;
+      background: rgba(255,255,255,0.04);
+      border-radius: 12px;
+    }
+
+    h2 {
+      margin-top: 0;
+    }
+
+    .hero {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 30px;
+      flex-wrap: wrap;
+    }
+
+    .hero p {
+      color: #93c5fd;
+      line-height: 1.6;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 15px;
+      padding: 10px 18px;
+      background: #3b82f6;
+      color: #032033;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .profile-img {
+      width: 180px;
+      height: 180px;
+      border-radius: 12px;
+      border: 2px solid #3b82f6;
+      object-fit: cover;
+      transition: .4s;
+    }
+
+    .profile-img:hover {
+      transform: scale(1.15);
+    }
+
+    .skills, .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .box {
+      background: rgba(255,255,255,0.03);
+      padding: 20px;
+      border-left: 3px solid #3b82f6;
+      border-radius: 8px;
+    }
+
+    ul {
+      padding-left: 20px;
+    }
+
+    li {
+      margin-bottom: 6px;
+      color: #c3ddff;
+    }
+
+    .project-card {
+      background: rgba(255,255,255,0.03);
+      border-radius: 10px;
+      overflow: hidden;
+      transition: .3s;
+    }
+
+    .project-card:hover {
+      transform: translateY(-5px);
+    }
+
+    .project-card img {
+      width: 100%;
+      height: 150px;
+      object-fit: cover;
+    }
+
+    .project-card div {
+      padding: 15px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #032033;
+      color: #93c5fd;
+      margin-top: 60px;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">AF</div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">À propos</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section id="home" class="hero">
+  <div>
+    <h2>Hello — I'm Ayoub Fejraoui</h2>
+    <p>Je crée des interfaces web simples, modernes et efficaces en utilisant HTML et CSS.</p>
+    <a href="#contact" class="btn">Contact me</a>
+  </div>
+  <img src="WhatsApp Image 2025-11-27 à 11.34.34_f9da3f63.jpg" class="profile-img" alt="Ayoub">
+</section>
+
+<section id="about">
+  <h2>À propos de moi</h2>
+  <p>
+    Étudiant passionné par le développement web. J’aime concevoir des pages propres,
+    structurées et faciles à utiliser.
+  </p>
+</section>
+
+<section id="skills">
+  <h2>Compétences</h2>
+  <div class="skills">
+    <div class="box">
+      <h3>Langages</h3>
+      <ul>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>Bases de C</li>
+      </ul>
+    </div>
+
+    <div class="box">
+      <h3>Outils</h3>
+      <ul>
+        <li>VS Code</li>
+        <li>Dev C++</li>
+        <li>GitHub</li>
+      </ul>
+    </div>
+
+    <div class="box">
+      <h3>Soft Skills</h3>
+      <ul>
+        <li>Autonomie</li>
+        <li>Motivation</li>
+        <li>Apprentissage rapide</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <h2>Projets</h2>
+  <div class="projects">
+
+    <div class="project-card">
+      <img src="FFFF.jpeg" alt="">
+      <div>
+        <h3>site professionale des voyages et des tripes</h3>
+        <p>un site des nouvelles</p>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <img src="WhatsApp Image 2026-01-08 at 08.53.37.jpeg" alt="">
+      <div>
+        <h3>Page Landing</h3>
+        <p>Landing page responsive en HTML/CSS.</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <p>Email : ayoubfejraoui88@gmail.com</p>
+</section>
+
+<footer>
+  © 2026 — Ayoub Fejraoui
+</footer>
+
+</body>
+</html>
